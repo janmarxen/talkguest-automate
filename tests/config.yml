@@ -1,0 +1,25 @@
+faturacao_file: mock_data/resumo_faturacao_test.xlsx
+guests_file: mock_data/Lista_hospedes_test.xlsx
+iva_rates:
+  açores: 0.04
+  fuzeta: 0.06
+occupancy_report: mock_data/Relatório_Ocupação_integration.xlsx
+property_groups:
+  angra_combined:
+  - Angra I
+  - Angra II
+  - Angra III
+  casas_separate:
+  - Casa 1
+  - Casa 2
+  - Casa 3
+  - Casa 4
+  - Casa 5
+  doze_ribeiras_combined:
+  - Doze Ribeiras 0
+  - Doze Ribeiras 1
+  fuzeta_combined:
+  - Fuzeta 0
+  - Fuzeta 1
+reservations_file: mock_data/lista_reservas_test.xlsx
+revenue_report: mock_data/Relatório_Faturação_integration.xlsx
