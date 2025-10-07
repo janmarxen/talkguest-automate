@@ -102,6 +102,11 @@ error.log
 output/*.xlsx
 data/*/
 !data/.gitkeep
+logs/
+
+# Docker
+.docker/
+*.tar
 
 # Temporary files
 *.tmp

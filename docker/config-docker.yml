@@ -1,0 +1,21 @@
+guests_file: data/agosto/Lista dos hóspedes todos.xlsx
+iva_rates:
+  açores: 0.04
+  fuzeta: 0.06
+occupancy_report: output/Relatório_Agosto_Ocupação.xlsx
+property_groups:
+  angra_combined:
+  - Angra I
+  - Angra II
+  - Angra III
+  casas_separate:
+  - Casa do Calhau
+  - Casa da Canadinha
+  doze_ribeiras_combined:
+  - Doze Ribeiras 0
+  - Doze Ribeiras 1
+  fuzeta_combined:
+  - Fuzeta 0
+  - Fuzeta 1
+reservations_file: data/agosto/lista_reservas Agosto.xlsx
+revenue_report: output/Relatório_Agosto_Faturação.xlsx
